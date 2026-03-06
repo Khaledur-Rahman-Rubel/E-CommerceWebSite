@@ -8,7 +8,7 @@ An e-commerce application, view details, manage a shopping cart, and complete a 
 
 ## Tech Stack Used
 
-- **React 19** – Frontend UI framework
+- **React 18** – Frontend UI framework
 - **Vite 7** – Fast development server & bundler
 - **Tailwind CSS 4** – Utility-first styling framework
 - **React Toastify** – Toast notifications for UX feedback

@@ -28,7 +28,7 @@ const App = () => {
                   element={
                     <>
                       <HomePage />
-                      <NewProducts />
+                      <MovieList />
                       <ContactUs />
                     </>
                   }
